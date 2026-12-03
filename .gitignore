@@ -1,0 +1,45 @@
+# Lokale builds en releasebestanden (publiceer via Releases / de productsite).
+/target/
+/dist/
+/SimpleCAD-website.zip
+/website/downloads/
+/website/update.json
+/packaging/offline/
+
+# Gegenereerd door packaging/publish.py. Screenshots en lesmodellen zijn bronbestanden.
+/website/*.html
+/website/en/*.html
+/website/assets/favicon.ico
+/website/assets/logo.png
+/website/assets/logo-tekst.png
+
+# Interne referenties en werknotities, lokaal behouden.
+/instructies/
+/screenshots/
+/specs/
+/AGENTS.md
+
+# Alleen bekende openbare modellen in Git, geen persoonlijke ontwerpen of exports.
+*.[sS][cC][aA][dD]
+*.[sS][cC][aA][dD][jJ][eE]
+*.stl
+*.3mf
+!/voorbeelden/Blok met gat.scadje
+!/voorbeelden/Gatvoorbeeld.scadje
+!/voorbeelden/Werkvlak.scadje
+!/website/examples/tag.scad
+!/website/examples/tag.scadje
+
+# Machinegebonden instellingen, caches en signingmateriaal.
+__pycache__/
+*.py[cod]
+/.pi/
+/.vscode/
+/.idea/
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+Thumbs.db
+.DS_Store

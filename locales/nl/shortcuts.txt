@@ -1,0 +1,18 @@
+Ctrl+C / X / V   Kopiëren, knippen en plakken
+Delete / Backspace   Selectie verwijderen
+Ctrl+A / Ctrl+D   Alles selecteren / dupliceren
+Ctrl+Z / Ctrl+Y of Ctrl+Shift+Z   Ongedaan / opnieuw
+Ctrl+B / Ctrl+G   Groeperen / samenvoegen
+Ctrl+Shift+G   Groep opheffen
+H / S   Gat / massief
+Pijltjes   Selectie 1 mm verplaatsen (Shift: 10 mm)
+Ctrl+↑ / ↓   Selectie omhoog / omlaag (Shift: 10 mm)
+Ctrl+N / O / S   Nieuw, openen, opslaan
+Ctrl+Shift+S   Opslaan als
+Ctrl+W / Ctrl+Q   Venster sluiten
++ / −   Zoomen
+Esc   Annuleren of selectie opheffen
+F1   Dit overzicht
+
+Gebruik op macOS Cmd in plaats van Ctrl.
+In een tekstveld bewerk je tekst, niet je ontwerp.

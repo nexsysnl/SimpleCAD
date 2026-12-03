@@ -1,0 +1,7 @@
+Sphere
+Cone
+Tube
+Torus
+Pyramid
+Roof
+Wedge

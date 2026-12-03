@@ -1,0 +1,87 @@
+Additional typefaces bundled unmodified. Full license texts follow in the application and are in this directory.
+
+BebasNeue-Regular.ttf
+Copyright © 2010 by Dharma Type.
+OFL-1.1
+http://scripts.sil.org/OFL
+
+CaesarDressing-Regular.ttf
+Copyright (c) 2011 by Open Window (dathanboardman@gmail.com) with Reseved Font Name "Caesar Dressing"
+OFL-1.1
+http://scripts.sil.org/OFL
+
+Caladea-Italic.ttf
+Copyright (c) 2012 Huerta Tipografia
+Apache-2.0
+http://www.apache.org/licenses/LICENSE-2.0
+
+Carlito-Italic.ttf
+Copyright (c) 2010-2013 by tyPoland Lukasz Dziedzic with Reserved Font Name "Carlito". Licensed under the SIL Open Font License, Version 1.1.
+OFL-1.1
+http://scripts.sil.org/OFL
+
+FredokaOne-Regular.ttf
+Copyright (c) 2011 Milena B Brandao (milenabbrandao@gmail.com), with Reserved Font Name "Fredoka"
+OFL-1.1
+http://scripts.sil.org/OFL
+
+IndieFlower-Regular.ttf
+Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)
+OFL-1.1
+ http://scripts.sil.org/OFL
+
+Itim-Regular.ttf
+Copyright (c) 2015, Cadson Demak (info@cadsondemak.com), Copyright (c) 2014, Pablo Impallari (www.impallari.com|impallari@gmail.com)
+OFL-1.1
+http://scripts.sil.org/OFL
+
+Kalam-Regular.ttf
+Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+OFL-1.1
+http://scripts.sil.org/OFL
+
+Lato-Black.ttf
+Copyright (c) 2011-2014 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name "Lato". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). 
+OFL-1.1
+http://scripts.sil.org/OFL
+
+LiberationMono-Italic.ttf
+Digitized data copyright (c) 2010 Google Corporation.
+Copyright (c) 2012 Red Hat, Inc.
+OFL-1.1
+http://scripts.sil.org/OFL
+
+MountainsofChristmas-Bold.ttf
+Copyright (c) 2010 2011, Font Diner, Inc DBA Tart Workshop (diner@fontdiner.com) with Reserved Font Name "Mountains of Christmas"
+OFL-1.1
+http://scripts.sil.org/OFL
+
+NotoSerif-Bold.ttf
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+OFL-1.1
+https://scripts.sil.org/OFL
+
+OldStandardTT-Regular.ttf
+Copyright 2011 The Old Standard Project Authors (amkryukov@gmail.com)
+OFL-1.1
+http://scripts.sil.org/OFL
+
+PermanentMarker-Regular.ttf
+Copyright (c) 2010 by Font Diner, Inc. All rights reserved.
+Apache-2.0
+http://www.apache.org/licenses/LICENSE-2.0
+
+Rubik-Bold.ttf
+Copyright (c) 2015 by Hubert & Fischer. All rights reserved. Hebrew characters (c) 2016 by Meir Sadan.
+OFL-1.1
+http://scripts.sil.org/OFL
+
+Skranji-Regular.ttf
+Copyright (c) 2012 by Font Diner, Inc DBA Neapolitan (diner@fontdiner.com) with Reseved Font Name "Skranji"
+OFL-1.1
+http://scripts.sil.org/OFL
+
+Slabo27px-Regular.ttf
+Copyright (c) 2013, Tiro Typeworks Ltd (www.tiro.com).
+OFL-1.1
+http://scripts.sil.org/OFL

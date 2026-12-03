@@ -1,0 +1,10 @@
+[
+  {
+    "shape": {"Group": [
+      {"shape": {"Box": [24, 20, 8]}, "pos": [0, 0, 0], "hole": false},
+      {"shape": {"Cylinder": [10, 10, 14]}, "pos": [0, 0, 0], "hole": true}
+    ]},
+    "pos": [0, 0, 0],
+    "hole": false
+  }
+]

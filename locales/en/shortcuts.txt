@@ -1,0 +1,18 @@
+Ctrl+C / X / V   Copy, cut and paste
+Delete / Backspace   Delete selection
+Ctrl+A / Ctrl+D   Select all / duplicate
+Ctrl+Z / Ctrl+Y or Ctrl+Shift+Z   Undo / redo
+Ctrl+B / Ctrl+G   Bundle / merge
+Ctrl+Shift+G   Ungroup
+H / S   Hole / solid
+Arrow keys   Move selection by 1 mm (Shift: 10 mm)
+Ctrl+Up / Down   Raise / lower selection (Shift: 10 mm)
+Ctrl+N / O / S   New, open, save
+Ctrl+Shift+S   Save as
+Ctrl+W / Ctrl+Q   Close window
++ / −   Zoom
+Esc   Cancel or deselect
+F1   Show shortcuts
+
+On macOS use Cmd instead of Ctrl.
+In a text field these keys edit text, not the design.
