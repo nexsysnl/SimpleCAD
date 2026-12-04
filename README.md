@@ -2,7 +2,7 @@
 
 **English** · [Nederlands](README.nl.md)
 
-SimpleCAD is an offline 3D editor for students aged 11 and up. Build a model from shapes, text and holes, then export it as an STL or 3MF file in millimetres for 3D printing. The editor currently uses Dutch labels; the guide and lessons are available in English and Dutch.
+SimpleCAD is an offline 3D editor for students. Build a model from shapes, text and holes, then export it as an STL or 3MF file in millimetres for 3D printing. The editor currently uses Dutch labels; the guide and lessons are available in English and Dutch.
 
 [Download SimpleCAD](https://www.nexsys.nl/simplecad/en/index.html) · [User guide](https://www.nexsys.nl/simplecad/en/help.html) · [Lessons](https://www.nexsys.nl/simplecad/en/lessons.html)
 
