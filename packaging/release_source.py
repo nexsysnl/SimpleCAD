@@ -10,7 +10,7 @@ def package_source(root, dest):
     inputs = {}
     def add(name, file):
         inputs[str(name)] = file.read_bytes()
-    for name in ('LICENSE','LICENSING.md','Cargo.toml','Cargo.lock','build.rs','README.md','website/examples/tag.scad','voorbeelden/Blok met gat.scadje','voorbeelden/Gatvoorbeeld.scadje','voorbeelden/Werkvlak.scadje'):
+    for name in ('LICENSE','LICENSING.md','Cargo.toml','Cargo.lock','build.rs','README.md','README.nl.md','website/examples/tag.scad','voorbeelden/Blok met gat.scadje','voorbeelden/Gatvoorbeeld.scadje','voorbeelden/Werkvlak.scadje'):
         add(name,root/name)
     for directory in ('src','assets','licenses','locales','packaging/pages','website/assets'):
         for f in (root/directory).rglob('*'):
